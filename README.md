@@ -1,5 +1,5 @@
 # Echo-releases
-Find the latest release of Echo - Ai Note taker here
+Echo - AI Note Taker Latest Release Page
 
   **What's included:**
   - Live transcription (mic + system audio)
