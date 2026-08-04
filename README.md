@@ -1,3 +1,5 @@
+* THE BETA IS CURRENTLY UNSTABLE, DO NOT DOWNLOAD IF SEEKING A STABLE BETA*
+
 # Echo-releases
 Echo - AI Note Taker Latest Release Page
 
